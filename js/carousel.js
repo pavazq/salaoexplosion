@@ -103,14 +103,14 @@ function initImageTrail(container) {
 
   const MAX_CARDS  = 7;    /* máximo de cards visíveis ao mesmo tempo */
   const MIN_DIST   = 35;   /* px que o mouse precisa mover para spawnar nova foto */
-  const CARD_W     = 145;
-  const CARD_H     = 180;
+  const CARD_W     = Math.round(Math.min(215, Math.max(140, window.innerWidth * 0.138)));
+  const CARD_H     = Math.round(CARD_W * 1.25);
   const ROT_RANGE  = 18;
   const FADE_MS    = 300;  /* duração do fade out ao remover */
 
   Object.assign(container.style, {
     position: 'relative',
-    height:   'clamp(440px, 56vw, 600px)',
+    height:   'clamp(500px, 55.5vw, 890px)',
     overflow: 'hidden',
     cursor:   'crosshair',
   });
@@ -133,10 +133,10 @@ function initImageTrail(container) {
   const sub = document.createElement('span');
   Object.assign(sub.style, {
     fontFamily:    'var(--font-body, Outfit, sans-serif)',
-    fontSize:      '0.78rem',
-    letterSpacing: '0.18em',
+    fontSize:      '0.9rem',
+    letterSpacing: '0.15em',
     textTransform: 'uppercase',
-    color:         'var(--accent, #b14eff)',
+    color:         '#cf97ff',
     fontWeight:    '500',
   });
   sub.textContent = 'Resultados reais';
@@ -156,13 +156,13 @@ function initImageTrail(container) {
 
   const hintEl = document.createElement('span');
   Object.assign(hintEl.style, {
-    fontSize:      '0.72rem',
-    letterSpacing: '0.12em',
-    textTransform: 'uppercase',
-    color:         'rgba(237,230,247,0.4)',
+    fontSize:      '1rem',
+    letterSpacing: '0.02em',
+    color:         'rgba(237,230,247,0.84)',
     marginTop:     '0.75rem',
   });
   hintEl.textContent = 'Mova o mouse para explorar';
+  if (window.matchMedia('(hover: none)').matches) hintEl.style.display = 'none';
 
   label.appendChild(sub);
   label.appendChild(title);
@@ -191,7 +191,7 @@ function initImageTrail(container) {
     }, FADE_MS);
   }
 
-  function spawnCard(x, y) {
+  function spawnCard(x, y, rotFixa) {
     /* Descarta o mais antigo se já atingiu o limite */
     if (activeCards.length >= MAX_CARDS) {
       const oldest = activeCards.shift();
@@ -201,7 +201,7 @@ function initImageTrail(container) {
     const src = IMAGES[currentIdx % IMAGES.length];
     currentIdx++;
 
-    const rot = (Math.random() - 0.5) * ROT_RANGE * 2;
+    const rot = rotFixa !== undefined ? rotFixa : (Math.random() - 0.5) * ROT_RANGE * 2;
 
     const card = document.createElement('div');
     card._rot = rot;
@@ -242,6 +242,17 @@ function initImageTrail(container) {
     }));
   }
 
+  /* Fotos em repouso: a seção já aparece com resultados em volta do título.
+     Conforme o mouse anda, as novas entram e estas saem, como antes. */
+  const REPOUSO = [[7, 27, -9, 70], [27, 19, 6, 28], [73, 19, -6, 44], [93, 27, 9, 90], [15, 77, 7, 110], [85, 77, -7, 60], [50, 81, 3, 34]];
+  let espera = null;
+  function repousa() {
+    if (activeCards.length || lastSpawnX !== null) return;
+    const w = container.clientWidth, h = container.clientHeight;
+    REPOUSO.forEach((p, i) => setTimeout(() => { if (lastSpawnX === null) { spawnCard(w * p[0] / 100, h * p[1] / 100, p[2]); const c = activeCards[activeCards.length - 1]; c.classList.add('foto-r'); c.style.setProperty('--d', p[3]); } }, i * 110));
+  }
+  new IntersectionObserver((es, ob) => { if (es[0].isIntersecting) { ob.disconnect(); repousa(); } }, { threshold: 0.3 }).observe(container);
+
   /* Rastreia o mouse dentro do container */
   container.addEventListener('mousemove', (e) => {
     const r = container.getBoundingClientRect();
@@ -271,6 +282,8 @@ function initImageTrail(container) {
     toRemove.forEach((card, i) => {
       setTimeout(() => removeCard(card), i * 60);
     });
+    clearTimeout(espera);
+    espera = setTimeout(repousa, 900);
   });
 }
 
