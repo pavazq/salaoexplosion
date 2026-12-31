@@ -16,6 +16,9 @@ RewriteRule ^landing\.html$ /landing/ [R=301,L]
 RewriteRule ^landing$ /landing/ [R=301,L]
 
 # ── Cache ─────────────────────────────────────────────────────────────
+# Capa do hero do computador
+AddType image/avif .avif
+
 # Sem estas regras o servidor nao manda Cache-Control para HTML, e o
 # navegador decide sozinho por quanto tempo guardar. Resultado: a pessoa
 # continua vendo a pagina antiga depois do deploy, sem nem revalidar.
@@ -34,7 +37,7 @@ RewriteRule ^landing$ /landing/ [R=301,L]
 
   # Imagens, fontes e video nao tem versao no nome. Uma semana equilibra
   # velocidade e a chance de um arquivo ser trocado mantendo o mesmo nome.
-  <FilesMatch "\.(jpg|jpeg|png|webp|gif|svg|ico|woff|woff2|ttf|mp4|m4a)$">
+  <FilesMatch "\.(jpg|jpeg|png|webp|avif|gif|svg|ico|woff|woff2|ttf|mp4|m4a)$">
     Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
 </IfModule>

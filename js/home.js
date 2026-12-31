@@ -11,9 +11,10 @@
   var naMao = parado;
   function icone() { pausa.innerHTML = ICONE[v.paused ? 1 : 0]; pausa.setAttribute('aria-label', v.paused ? 'Tocar o vídeo' : 'Pausar o vídeo'); }
   function toca(el) { var p = el.play(); if (p) p.catch(function () {}); }
-  v.poster = 'home/capa-' + qual + '.jpg';
+  // a hospedagem reduz JPG com mais de 1600 px de largura: a capa do computador vai em AVIF, que ela não mexe
+  v.poster = 'home/capa-' + qual + (qual === 'computador' ? '.avif' : '.jpg?v=2');
   if (parado) v.autoplay = false;
-  v.src = 'home/hero-' + qual + '.mp4';
+  v.src = 'home/hero-' + qual + '.mp4?v=2';
   v.onplay = v.onpause = icone; icone();
   pausa.onclick = function () { naMao = !v.paused; naMao ? v.pause() : toca(v); };
 
