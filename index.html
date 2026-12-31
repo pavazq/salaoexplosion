@@ -14,12 +14,11 @@
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://salaoexplosion.com.br/assets/img/og-image-v3.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" type="image/avif" href="home/capa-computador.avif" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
-  <link rel="preload" as="image" href="home/capa-celular.jpg?v=2" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261105a">
-  <link rel="stylesheet" href="css/home.css?v=20261231g">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/outfit-var.woff2" crossorigin>
+  <link rel="preload" as="image" type="image/avif" href="home/capa-computador.avif?v=3" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="home/capa-celular.avif" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css?v=20261231h">
+  <link rel="stylesheet" href="css/home.css?v=20261231h">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/favicon.png">
   <script defer src="js/analytics.js?v=20260630c"></script>
@@ -308,7 +307,12 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
 
   <!-- ========== HERO ========== -->
   <section class="hx">
-    <div class="hx__fundo"><video class="hx__v" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></div>
+    <div class="hx__fundo"><video class="hx__v" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
+      <source src="home/hero-celular-leve.mp4" type='video/mp4; codecs="hvc1.1.6.L150.B0"' media="(max-width:900px) and (orientation:portrait)">
+      <source src="home/hero-celular.mp4?v=2" type="video/mp4" media="(max-width:900px) and (orientation:portrait)">
+      <source src="home/hero-computador-leve.mp4" type='video/mp4; codecs="hvc1.1.6.L150.B0"'>
+      <source src="home/hero-computador.mp4?v=2" type="video/mp4">
+    </video></div>
     <div class="hx__t">
       <h1>Venha sentir<svg class="hx__ass" viewBox="0 0 4344 1632" role="img" aria-label="Explosion"><use href="#ass"/></svg>em seu coração.</h1>
       <div class="hx__b">
@@ -481,7 +485,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         <a href="sobre.html" class="btn-cta btn-cta-solid sobre__cta">Quero conhecer</a>
       </div>
       <div class="sobre__video-wrap reveal reveal-delay-1">
-        <video data-toca muted loop playsinline preload="none" poster="home/espaco.jpg">
+        <video data-toca muted loop playsinline preload="none" data-capa="home/espaco.jpg">
           <source src="home/espaco.mp4" type="video/mp4">
         </video>
       </div>
@@ -975,7 +979,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
 
       <!-- Vídeo da massagem em loop -->
       <div class="massagem-video reveal reveal-delay-1">
-        <video class="massagem-video__el" data-toca muted loop playsinline preload="none" poster="home/massagem.jpg">
+        <video class="massagem-video__el" data-toca muted loop playsinline preload="none" data-capa="home/massagem.jpg">
           <source src="home/massagem.mp4" type="video/mp4">
         </video>
         <div class="massagem-video__overlay"></div>
@@ -1139,10 +1143,10 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         <!-- Vídeos laterais, dois reels lado a lado -->
         <div class="google-reviews__video reveal">
           <div class="gr-reels">
-            <video data-toca muted loop playsinline preload="none" poster="home/reel-1.jpg" class="gr-reel">
+            <video data-toca muted loop playsinline preload="none" data-capa="home/reel-1.jpg" class="gr-reel">
               <source src="home/reel-1.mp4" type="video/mp4">
             </video>
-            <video data-toca muted loop playsinline preload="none" poster="home/reel-2.jpg" class="gr-reel gr-reel--offset">
+            <video data-toca muted loop playsinline preload="none" data-capa="home/reel-2.jpg" class="gr-reel gr-reel--offset">
               <source src="home/reel-2.mp4" type="video/mp4">
             </video>
           </div>
@@ -1360,7 +1364,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         <p>&copy; 2026 Salão Explosion. Todos os direitos reservados.</p>
         <a class="footer__made" href="https://pavazq.github.io" target="_blank" rel="noopener noreferrer" aria-label="Site feito por hera. — abre em nova aba">
           <span class="footer__made-label">feito por</span>
-          <img class="footer__made-logo" src="assets/img/hera-logo-branco.png" alt="hera." width="480" height="420">
+          <img class="footer__made-logo" src="assets/img/hera-logo-branco.png" alt="hera." loading="lazy" width="480" height="420">
         </a>
       </div>
     </div>
@@ -1397,6 +1401,6 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
 
   <script src="js/main.js?v=20261105a"></script>
   <script src="js/carousel.js?v=20261231b"></script>
-  <script src="js/home.js?v=20261231d"></script>
+  <script src="js/home.js?v=20261231h"></script>
 </body>
 </html>

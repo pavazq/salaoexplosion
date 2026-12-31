@@ -11,10 +11,9 @@
   var naMao = parado;
   function icone() { pausa.innerHTML = ICONE[v.paused ? 1 : 0]; pausa.setAttribute('aria-label', v.paused ? 'Tocar o vídeo' : 'Pausar o vídeo'); }
   function toca(el) { var p = el.play(); if (p) p.catch(function () {}); }
-  // a hospedagem reduz JPG com mais de 1600 px de largura: a capa do computador vai em AVIF, que ela não mexe
-  v.poster = 'home/capa-' + qual + (qual === 'computador' ? '.avif' : '.jpg?v=2');
-  if (parado) v.autoplay = false;
-  v.src = 'home/hero-' + qual + '.mp4?v=2';
+  // o HTML ja traz os videos, para baixarem antes dos scripts. Navegador antigo ignora o tamanho de tela e pega o errado: corrige aqui
+  if (v.currentSrc && v.currentSrc.indexOf('hero-' + qual) < 0) v.src = 'home/hero-' + qual + '.mp4?v=2';
+  if (parado) { v.autoplay = false; v.pause(); }
   v.onplay = v.onpause = icone; icone();
   pausa.onclick = function () { naMao = !v.paused; naMao ? v.pause() : toca(v); };
 
@@ -24,6 +23,11 @@
     document.body.classList.toggle('no-hero', e.intersectionRatio > .4);
     if (!naMao) e.isIntersecting ? toca(v) : v.pause();
   }, { threshold: [0, .4, .8] }).observe(hero);
+
+  // as capas dos vídeos de baixo só baixam depois que o hero começa, para não disputar a internet com ele
+  var capas = function () { document.querySelectorAll('video[data-capa]').forEach(function (x) { x.poster = x.dataset.capa; x.removeAttribute('data-capa'); }); };
+  v.addEventListener('playing', capas, { once: true });
+  if (parado) capas(); else { setTimeout(capas, 2500); addEventListener('scroll', capas, { once: true, passive: true }); }
 
   // cada vídeo só baixa e toca quando aparece na tela
   if (!parado) {

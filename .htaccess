@@ -15,6 +15,12 @@ RewriteRule ^ https://salaoexplosion.com.br%{REQUEST_URI} [R=301,L]
 RewriteRule ^landing\.html$ /landing/ [R=301,L]
 RewriteRule ^landing$ /landing/ [R=301,L]
 
+# Versoes antigas soltas na raiz: levam para a pagina atual, dentro da pasta
+RewriteRule ^guia-sobrevivencia-capilar\.html$ /guia-sobrevivencia-capilar/ [R=301,L]
+RewriteRule ^orientacao-pre-corte\.html$ /orientacao-pre-corte/ [R=301,L]
+RewriteRule ^orientacao-massagem\.html$ /orientacao-massagem/ [R=301,L]
+RewriteRule ^orientacao-massagem-pos\.html$ /orientacao-massagem-pos/ [R=301,L]
+
 # ── Cache ─────────────────────────────────────────────────────────────
 # Capa do hero do computador
 AddType image/avif .avif
