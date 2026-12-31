@@ -6,8 +6,8 @@
    - Os "stubs" (gtag/clarity/fbq) são definidos JÁ, então qualquer
      window.track() enfileira o evento na hora — nada se perde, mesmo
      se a pessoa clicar nos primeiros segundos.
-   - Os scripts pesados de cada serviço são baixados só quando o
-     navegador fica ocioso (requestIdleCallback), fora do caminho
+   - Os scripts pesados de cada serviço são baixados só quando a
+     página termina de abrir e o navegador fica ocioso, fora do caminho
      crítico → não trava a rolagem nem o carregamento.
 
    Para LIGAR um serviço, troque o placeholder pelo ID real.
@@ -83,11 +83,17 @@
     if (pixelOn)   inject('https://connect.facebook.net/en_US/fbevents.js');
   }
 
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(boot, { timeout: 2500 });
-  } else if (document.readyState === 'complete') {
-    setTimeout(boot, 600);
-  } else {
-    window.addEventListener('load', function () { setTimeout(boot, 600); });
+  // espera a página terminar de abrir (no máximo 4 s), para não disputar a internet do celular
+  var foi = false;
+  function depois() {
+    if (foi) return;
+    foi = true;
+    if ('requestIdleCallback' in window) requestIdleCallback(boot, { timeout: 1500 });
+    else setTimeout(boot, 600);
+  }
+  if (document.readyState === 'complete') depois();
+  else {
+    window.addEventListener('load', depois);
+    setTimeout(depois, 4000);
   }
 })();
