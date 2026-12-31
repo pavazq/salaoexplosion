@@ -18,7 +18,7 @@
   <link rel="preload" as="image" type="image/avif" href="home/capa-computador.avif?v=3" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="home/capa-celular.avif" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css?v=20261231h">
-  <link rel="stylesheet" href="css/home.css?v=20261231h">
+  <link rel="stylesheet" href="css/home.css?v=20261231i">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/favicon.png">
   <script defer src="js/analytics.js?v=20260630c"></script>
@@ -523,68 +523,51 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
   <!-- ========== EQUIPE ========== -->
   <section class="equipe section-dark" id="equipe">
     <div class="container">
-      <div class="equipe__mini-showcase reveal">
-        <span class="label">Nossa equipe</span>
-
-        <!-- Destaque Marly -->
-        <div class="equipe__idx-destaque">
-          <div class="equipe__idx-foto-wrap">
-            <img src="assets/img/opt/marly-1.jpg?v=20261231d" alt="Marly" class="equipe__idx-foto" style="object-position:center 20%;" loading="lazy">
-          </div>
-          <div class="equipe__idx-bio">
-            <h3 class="equipe__idx-nome">Marly</h3>
-            <span class="equipe__idx-role">Fundadora · Cabeleireira</span>
-            <p class="equipe__idx-desc">Especializada em todos os tipos de curvatura, cacheados, ondulados e crespos. Referência em coloridos vibrantes e cortes personalizados. No Explosion, a beleza única de cada cliente é realçada com carinho e excelência.</p>
-          </div>
-        </div>
-
-        <!-- Bolinhas das profissionais -->
-        <p class="equipe__mini-hint">Clique em uma profissional para conhecê-la</p>
-        <div class="equipe__mini-team equipe__mini-team--centered">
-          <button type="button" class="equipe__mini-card equipe__mini-card--1"
-            data-member="marly"
-            data-photo="assets/img/opt/marly-1.jpg?v=20261231d"
-            data-nome="Marly"
-            data-role="Fundadora · Cabeleireira"
-            data-position="center 20%"
-            data-desc="Especializada em todos os tipos de curvatura, cacheados, ondulados e crespos. Referência em coloridos vibrantes e cortes personalizados. No Explosion, a beleza única de cada cliente é realçada com carinho e excelência."
-            style="display:none">
-            <img src="assets/img/opt/marly-1.jpg?v=20261231d" alt="Marly" class="equipe__mini-img" loading="lazy">
-            <span class="equipe__mini-role">Marly · Cabeleireira</span>
+      <div class="eq reveal">
+        <h2 class="label eq__rotulo">Nossa equipe</h2>
+        <div class="eq__fotos">
+          <button type="button" class="eq__p on" data-eq="marly" aria-pressed="true" aria-controls="eq-marly">
+            <img src="home/equipe-marly.jpg" alt="Marly" width="896" height="1280" loading="lazy">
+            <span class="eq__leg"><b>Marly</b><small>Cabeleireira</small></span>
           </button>
-          <button type="button" class="equipe__mini-card equipe__mini-card--1"
-            data-member="hellen"
-            data-photo="assets/img/opt/hellen-2.jpg"
-            data-nome="Hellen"
-            data-role="Marketing · Coordenação"
-            data-position="center center"
-            data-desc="A força que move o Explosion nos bastidores e na frente das câmeras. Cuida do financeiro, da estrutura operacional, grava e edita os conteúdos e ainda pensa na estratégia de marketing. É quem garante que tudo aconteça.">
-            <img src="assets/img/opt/hellen-2.jpg" alt="Hellen" class="equipe__mini-img" style="object-position:center 30%;" loading="lazy">
-            <span class="equipe__mini-role">Hellen · Coordenação</span>
+          <button type="button" class="eq__p" data-eq="hellen" aria-pressed="false" aria-controls="eq-hellen">
+            <img src="home/equipe-hellen.jpg" alt="Hellen" width="896" height="1280" loading="lazy">
+            <span class="eq__leg"><b>Hellen</b><small>Coordenação</small></span>
           </button>
-          <button type="button" class="equipe__mini-card equipe__mini-card--2"
-            data-member="emilia"
-            data-photo="assets/img/opt/emilia-3.jpg"
-            data-nome="Emília"
-            data-role="Massoterapeuta"
-            data-position="center 20%"
-            data-desc="Especialista em diversas técnicas de massagem, desde relaxante até modeladora. Alivia tensões, melhora a circulação e renova energias. Um verdadeiro cuidado para o corpo e a mente.">
-            <img src="assets/img/opt/emilia-3.jpg" alt="Emília" class="equipe__mini-img" style="object-position:center 30%;" loading="lazy">
-            <span class="equipe__mini-role">Emília · Massagem</span>
+          <button type="button" class="eq__p" data-eq="emilia" aria-pressed="false" aria-controls="eq-emilia">
+            <img src="home/equipe-emilia.jpg" alt="Emília" width="896" height="1280" loading="lazy">
+            <span class="eq__leg"><b>Emília</b><small>Massagem</small></span>
           </button>
-          <button type="button" class="equipe__mini-card equipe__mini-card--3"
-            data-member="paloma"
-            data-photo="assets/img/opt/paloma-2.jpg?v=20261231d"
-            data-nome="Paloma"
-            data-role="Nutricionista &amp; Suporte"
-            data-position="center 18%"
-            data-desc="Nutricionista, CRN-3 66840. Atende no Explosion e também online, com plano alimentar individualizado. É também quem desenvolve o site e a identidade digital do salão e cuida da precificação dos serviços.">
-            <img src="assets/img/opt/paloma-2.jpg?v=20261231d" alt="Paloma" class="equipe__mini-img" style="object-position:center 18%;" loading="lazy">
-            <span class="equipe__mini-role">Paloma · Nutricionista</span>
+          <button type="button" class="eq__p" data-eq="paloma" aria-pressed="false" aria-controls="eq-paloma">
+            <img src="home/equipe-paloma.jpg" alt="Paloma" width="896" height="1280" loading="lazy">
+            <span class="eq__leg"><b>Paloma</b><small>Nutricionista</small></span>
           </button>
         </div>
-
-        <a href="equipe.html" class="btn-cta btn-cta-solid" style="margin-top:1.5rem;">Conhecer a equipe</a>
+        <div class="eq__txt">
+          <div class="eq__bios" aria-live="polite">
+            <div class="eq__bio on" id="eq-marly">
+              <h3 class="eq__nome">Marly</h3>
+              <p class="eq__funcao">Fundadora · Cabeleireira</p>
+              <p class="eq__desc">Especializada em todos os tipos de curvatura, cacheados, ondulados e crespos. Referência em coloridos vibrantes e cortes personalizados. No Explosion, a beleza única de cada cliente é realçada com carinho e excelência.</p>
+            </div>
+            <div class="eq__bio" id="eq-hellen">
+              <h3 class="eq__nome">Hellen</h3>
+              <p class="eq__funcao">Marketing · Coordenação</p>
+              <p class="eq__desc">A força que move o Explosion nos bastidores e na frente das câmeras. Cuida do financeiro, da estrutura operacional, grava e edita os conteúdos e ainda pensa na estratégia de marketing. É quem garante que tudo aconteça.</p>
+            </div>
+            <div class="eq__bio" id="eq-emilia">
+              <h3 class="eq__nome">Emília</h3>
+              <p class="eq__funcao">Massoterapeuta</p>
+              <p class="eq__desc">Especialista em diversas técnicas de massagem, desde relaxante até modeladora. Alivia tensões, melhora a circulação e renova energias. Um verdadeiro cuidado para o corpo e a mente.</p>
+            </div>
+            <div class="eq__bio" id="eq-paloma">
+              <h3 class="eq__nome">Paloma</h3>
+              <p class="eq__funcao">Nutricionista &amp; Suporte</p>
+              <p class="eq__desc">Nutricionista, CRN-3 66840. Atende no Explosion e também online, com plano alimentar individualizado. É também quem desenvolve o site e a identidade digital do salão e cuida da precificação dos serviços.</p>
+            </div>
+          </div>
+          <a href="equipe.html" class="btn-cta btn-cta-solid">Conhecer a equipe</a>
+        </div>
       </div>
     </div>
   </section>
@@ -1401,6 +1384,6 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
 
   <script src="js/main.js?v=20261105a"></script>
   <script src="js/carousel.js?v=20261231b"></script>
-  <script src="js/home.js?v=20261231h"></script>
+  <script src="js/home.js?v=20261231i"></script>
 </body>
 </html>

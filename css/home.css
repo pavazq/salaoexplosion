@@ -23,11 +23,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .rmq-card__author,[data-page="home"] .gr-card__author{font-size:.94rem;letter-spacing:.02em;color:#cdaeea}
 [data-page="home"] .gr-card__text{font-size:1.03rem}
 [data-page="home"] .gr-card__stars svg{width:18px;height:18px}
-[data-page="home"] .equipe__idx-nome{font-size:clamp(2.2rem,4.2vw,3.3rem)}
-[data-page="home"] .equipe__idx-role{font-size:.92rem;letter-spacing:.07em;color:#cdaeea;margin-bottom:.9rem}
-[data-page="home"] .equipe__idx-desc{font-size:clamp(1.02rem,1.4vw,1.14rem);max-width:36ch}
-[data-page="home"] .equipe__mini-hint{font-size:1rem;letter-spacing:.01em;color:rgba(237,230,247,.86);margin-top:1rem}
-[data-page="home"] .equipe__mini-role{font-size:.9rem;letter-spacing:.01em;color:rgba(237,230,247,.9);line-height:1.3}
 [data-page="home"] .produto-card__body h3{font-size:1.3rem}
 [data-page="home"] .produto-card__body p{font-size:1rem;line-height:1.5}
 [data-page="home"] .produto-card__body .label{font-size:.84rem;color:var(--pink)}
@@ -69,11 +64,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 /* ---------- espaço, equipe, produtos ---------- */
 [data-page="home"] .sobre__container{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
 [data-page="home"] .sobre__title{min-height:2.35em;display:block}
-[data-page="home"] .equipe__idx-destaque{max-width:960px}
-[data-page="home"] .equipe__idx-foto{width:clamp(290px,32vw,430px)}
-[data-page="home"] .equipe__mini-team--centered{gap:2.2rem}
-[data-page="home"] .equipe__mini-img{width:124px;height:124px}
-[data-page="home"] .equipe__mini-card{gap:.7rem}
 [data-page="home"] .massagem-video{width:min(460px,100%)}
 [data-page="home"] .produto-card__img-wrap{width:clamp(130px,15.5vw,190px);min-width:clamp(130px,15.5vw,190px)}
 [data-page="home"] .produto-card__img{object-fit:cover;padding:0}
@@ -99,10 +89,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 @media (max-width:768px){
   [data-page="home"] .sobre__container{grid-template-columns:minmax(0,1fr)}
   [data-page="home"] .sobre__title{min-height:3.45em}
-  [data-page="home"] .equipe__mini-team--centered{gap:clamp(6px,3vw,16px)}
-  [data-page="home"] .equipe__mini-img{width:min(98px,25vw);height:min(98px,25vw)}
-  [data-page="home"] .equipe__mini-card{width:min(106px,27.5vw)}
-  [data-page="home"] .equipe__mini-role{white-space:normal}
   [data-page="home"] .massagem-video{width:min(340px,100%)}
   [data-page="home"] .gr-reel{width:min(170px,42vw)}
   [data-page="home"] .cta-final__text{font-size:1.12rem}
@@ -120,7 +106,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 
 /* ---------- fluidez: mesmo visual, menos trabalho por quadro ---------- */
 #scroll-orb,#scroll-orb-2{will-change:transform;backface-visibility:hidden}
-[data-page="home"] .equipe__mini-card,[data-page="home"] .reviews-marquee__track{will-change:transform}
 
 /* ---------- rolagem ----------
    1. cada bloco entra em cascata: rótulo, título palavra por palavra, texto e botão (home.js)
@@ -151,7 +136,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 }
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference) and (min-width:901px){
-    [data-page="home"] .sobre__video-wrap,[data-page="home"] .massagem-video,[data-page="home"] .nutri__photo,[data-page="home"] .equipe__idx-foto-wrap{--d:42;animation:corre linear both;animation-timeline:view()}
+    [data-page="home"] .sobre__video-wrap,[data-page="home"] .massagem-video,[data-page="home"] .nutri__photo{--d:42;animation:corre linear both;animation-timeline:view()}
     .gr-reel{--d:28}.gr-reel--offset{--d:84}
   }
 }
@@ -177,7 +162,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .header.scrolled::before{opacity:0}
 
 /* textos centralizados sem palavra sozinha na última linha */
-[data-page="home"] :is(.sobre__text,.massagens__cta-desc,.produtos__cta-desc,.nutri__desc,.dif-card__desc,.cta-final__text,.equipe__mini-hint,.produto-card__body p,.rmq-card__text,.gr-card__text){text-wrap:balance}
+[data-page="home"] :is(.sobre__text,.massagens__cta-desc,.produtos__cta-desc,.nutri__desc,.dif-card__desc,.cta-final__text,.produto-card__body p,.rmq-card__text,.gr-card__text){text-wrap:balance}
 
 /* botões: a mesma medida em toda a página e um brilho que passa ao apontar */
 [data-page="home"] section:not(.hx) .btn-cta-solid{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 2.2rem;font-size:1.06rem;margin-inline:auto}
@@ -190,8 +175,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
   [data-page="home"] :is(.rmq-card,.gr-card):hover{filter:brightness(1.14)}
   [data-page="home"] .dif-card .dif-card__cta svg{transition:transform .35s cubic-bezier(.22,1,.36,1)}
   [data-page="home"] .dif-card:hover .dif-card__cta svg{transform:translateX(6px)}
-  [data-page="home"] .equipe__mini-img{transition:scale .45s cubic-bezier(.22,1,.36,1)}
-  [data-page="home"] .equipe__mini-card:hover .equipe__mini-img{scale:1.07}
   [data-page="home"] .reviews-marquee__track-wrap:hover .reviews-marquee__track{animation-play-state:paused}
 }
 [data-page="home"] :is(a,button):focus-visible{outline:2px solid #fff;outline-offset:4px}
@@ -200,10 +183,6 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 /* espaço: o vídeo cresce e mostra o salão */
 [data-page="home"] .sobre__video-wrap{aspect-ratio:4/3;border-radius:24px}
 
-/* equipe */
-[data-page="home"] .equipe__idx-nome{color:#fff}
-[data-page="home"] .equipe__mini-role{display:block;white-space:normal}
-[data-page="home"] .equipe__mini-role b{display:block;font-weight:600;font-size:1.06rem;color:#fff;letter-spacing:0}
 
 /* avaliações: autora sempre no pé do cartão */
 [data-page="home"] .gr-card{display:flex;flex-direction:column}
@@ -351,3 +330,47 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .dif-card.reveal,[data-page="home"] .dif-card--2.reveal{transform:none;animation:none;transition:opacity .7s ease}
 [data-page="home"] .dif-card.reveal.visible,[data-page="home"] .dif-card--2.reveal.visible{transform:none;animation:none;opacity:1}
 @media (hover:hover){[data-page="home"] .dif-card:hover{transform:none;background:rgba(219,196,238,.05)}}
+
+/* ---------- equipe: as quatro lado a lado; quem é tocada abre e o texto acompanha ---------- */
+.eq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);grid-template-areas:"rot fotos" "txt fotos";grid-template-rows:auto auto;align-content:center;column-gap:clamp(2rem,4vw,3.6rem)}
+.eq__rotulo{grid-area:rot;align-self:end;margin:0 0 1rem;font-weight:500}
+.eq__txt{grid-area:txt;align-self:start}
+@media (min-width:1024px){.eq,.eq__rotulo{text-align:left}}
+.eq__fotos{grid-area:fotos;display:flex;gap:12px;height:clamp(500px,43vw,600px)}
+.eq__p{position:relative;flex:1 1 0;min-width:0;padding:0;border:0;border-radius:24px;overflow:hidden;background:#2c1243;cursor:pointer;color:#fff;font:inherit;transition:flex-grow .8s cubic-bezier(.22,1,.36,1);box-shadow:0 22px 54px rgba(7,0,14,.45);-webkit-tap-highlight-color:transparent}
+.eq__p.on{flex-grow:3.15;cursor:default}
+.eq__p img{position:absolute;top:0;left:50%;height:100%;width:auto;min-width:100%;max-width:none;aspect-ratio:7/10;object-fit:cover;transform:translateX(-50%);transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.eq__p:not(.on) img{transform:translateX(calc(-50% + var(--x,0%)))}
+.eq__p::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(219,196,238,.3);background:linear-gradient(rgba(27,10,43,0) 52%,rgba(27,10,43,.5) 74%,rgba(22,6,36,.94));transition:opacity .5s}
+.eq__p.on::after{background:none}
+.eq__p::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(45,18,68,.14);transition:opacity .5s}
+.eq__p.on::before{opacity:0}
+.eq__leg{position:absolute;z-index:2;left:0;right:0;bottom:1.15rem;text-align:center;line-height:1.25;transition:opacity .35s,transform .5s cubic-bezier(.22,1,.36,1)}
+.eq__leg b{display:block;font-weight:600;font-size:1.16rem}
+.eq__leg small{font-size:.9rem;color:#e2cdf3}
+.eq__p.on .eq__leg{opacity:0;transform:translateY(14px)}
+.eq__p[data-eq="emilia"]{--x:8%}.eq__p[data-eq="hellen"]{--x:2%}.eq__p[data-eq="marly"]{--x:-1.5%}
+.eq__bios{display:grid;margin-bottom:1.9rem}
+.eq__bio{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(16px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.eq__bio.on{visibility:visible;opacity:1;transform:none;transition:opacity .6s .18s,transform .8s .18s cubic-bezier(.22,1,.36,1)}
+.eq__nome{font-size:clamp(3rem,5.2vw,4.5rem);font-weight:600;line-height:1;letter-spacing:-.025em;color:#fff;margin:0 0 .9rem}
+.eq__funcao{font-size:1.06rem;font-weight:500;color:#e6a5c2;margin:0 0 1.1rem}
+.eq__desc{font-size:clamp(1.02rem,1.3vw,1.12rem);line-height:1.65;color:var(--text-light-secondary);margin:0;text-wrap:pretty}
+[data-page="home"] .eq .btn-cta-solid{margin-inline:0}
+@media (hover:hover){.eq__p:not(.on):hover::before{opacity:0}.eq__p:not(.on):hover .eq__leg{transform:translateY(-4px)}}
+@media (max-width:1023px){
+  .eq{grid-template-columns:minmax(0,1fr);grid-template-areas:"rot" "fotos" "txt";text-align:center;justify-items:center}
+  .eq__fotos{width:100%;height:500px}
+  .eq__txt{padding-top:1.9rem;max-width:34rem}
+}
+@media (max-width:640px){
+  .eq__fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;height:auto}
+  .eq__p{aspect-ratio:2/3;border-radius:18px;transition:none}
+  .eq__p.on{grid-column:1/-1;order:-1;aspect-ratio:1/1.08;border-radius:24px}
+  .eq__p img,.eq__p:not(.on) img{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;transition:none;object-position:50% 50%}
+  .eq .eq__p.on img{object-position:50% 26%}
+  .eq__leg{bottom:.7rem}.eq__leg b{font-size:1.06rem}.eq__leg small{font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce){.eq__p,.eq__p img,.eq__p::before,.eq__p::after,.eq__leg,.eq__bio,.eq__bio.on{transition:none}}
+@media (min-width:641px) and (max-width:1199px){.eq__p.on{flex-grow:2.5}.eq__fotos{gap:10px}}
+@media (max-width:370px){.eq__fotos{gap:8px}.eq__leg small{font-size:.8rem}}

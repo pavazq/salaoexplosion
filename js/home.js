@@ -37,16 +37,20 @@
     document.querySelectorAll('video[data-toca]').forEach(function (x) { ob.observe(x); });
   }
 
-  // equipe: nome em cima e função embaixo, também depois da troca de pessoa (main.js escreve "Nome · Função")
-  document.querySelectorAll('.equipe__mini-role').forEach(function (el) {
-    function arruma() {
-      var p = el.textContent.split(' · ');
-      if (p.length < 2) return;
-      var b = document.createElement('b'); b.textContent = p[0];
-      el.replaceChildren(b, ' ' + p[1]);
-    }
-    arruma();
-    new MutationObserver(arruma).observe(el, { childList: true });
+  // equipe: tocar em uma pessoa abre a foto e troca o texto
+  var faixas = [].slice.call(document.querySelectorAll('.eq__p'));
+  faixas.forEach(function (p) {
+    p.addEventListener('click', function () {
+      if (p.classList.contains('on')) return;
+      faixas.forEach(function (o) {
+        var sim = o === p;
+        o.classList.toggle('on', sim);
+        o.setAttribute('aria-pressed', sim);
+        document.getElementById('eq-' + o.dataset.eq).classList.toggle('on', sim);
+      });
+      if (innerWidth <= 640 && !matchMedia('(prefers-reduced-motion: reduce)').matches && p.animate)
+        faixas.forEach(function (o) { o.animate([{ opacity: 0, scale: '.96' }, { opacity: 1, scale: '1' }], { duration: 520, easing: 'cubic-bezier(.22,1,.36,1)' }); });
+    });
   });
 
   // ---------- rolagem: cascata e topo ----------
@@ -83,11 +87,10 @@
   }
   function filhos(el) {
     return [].slice.call(el.children).reduce(function (l, f) {
-      if (f.matches('.equipe__idx-bio')) return l.concat(filhos(f));
       return l.concat(f.tagName === 'H2' ? palavras(f) : f);
     }, []);
   }
-  var SO = '.equipe__mini-showcase > .label,.equipe__mini-hint,.equipe__mini-showcase > .btn-cta,.equipe__mini-showcase > div > .btn-cta';
+  var SO = '.eq__rotulo';
   var grupos = new Map();
   var entra = new IntersectionObserver(function (es) {
     es.forEach(function (e) {
@@ -103,16 +106,7 @@
       });
     });
   }, { rootMargin: '0px 0px -13% 0px', threshold: 0 });
-  // as bolinhas da equipe só sobem, sem apagar: o brilho em volta delas acende assim que aparecem
-  var bolas = document.querySelector('.equipe__mini-team--centered');
-  if (bolas) new IntersectionObserver(function (es, ob) {
-    if (!es[0].isIntersecting) return;
-    ob.disconnect();
-    [].slice.call(bolas.querySelectorAll('.equipe__mini-card')).forEach(function (el, i) {
-      el.animate([{ translate: '0 70px', offset: 0 }], { duration: 1200, delay: i * 120, easing: CURVA, fill: 'backwards' });
-    });
-  }).observe(bolas);
-  document.querySelectorAll('.diferenciais__header,.sobre__content,.reviews-marquee__header,.equipe__idx-destaque,.massagens__text,.section-header,.produto-cards,.produtos__cta,.google-reviews__header,.gr-reels,.google-reviews__info,.gr-cards,.nutri__head,.nutri__text,.cta-final__content,.footer__grid,' + SO).forEach(function (g) {
+  document.querySelectorAll('.diferenciais__header,.sobre__content,.reviews-marquee__header,.eq__fotos,.eq__txt,.massagens__text,.section-header,.produto-cards,.produtos__cta,.google-reviews__header,.gr-reels,.google-reviews__info,.gr-cards,.nutri__head,.nutri__text,.cta-final__content,.footer__grid,' + SO).forEach(function (g) {
     var l = g.matches(SO) ? [g] : filhos(g);
     if (!l.length || !g.offsetWidth) return;
     grupos.set(g, l);
