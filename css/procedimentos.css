@@ -255,3 +255,30 @@ a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media (max-width:389px){.proc-page-price__inner--table{padding-inline:.65rem}.proc-split__prices-table td{font-size:1.04rem;padding-inline:.2rem}.proc-split__prices-table td:nth-child(2){font-size:1.4rem}.proc-split__prices-table td:nth-child(3){font-size:.97rem}.proc-split__prices-table th{letter-spacing:0;padding-inline:.2rem}}
 @media (max-width:359px){.proc-page-price__inner--table{padding-inline:.4rem}.proc-split__prices-table td:nth-child(2){font-size:1.15rem}.proc-split__prices-table td{font-size:1rem;padding-inline:.1rem}.proc-split__prices-table td:nth-child(3){font-size:.92rem}.proc-split__prices-table th{letter-spacing:-.01em;padding-inline:.1rem}}
 @media (hover:hover){.categoria-card:hover,.cat-list--foto .cat-item:hover,.proc-opcoes .servico-card:hover{background:var(--cartao);border-color:transparent;filter:brightness(1.16);box-shadow:0 20px 48px rgba(7,0,14,.5)}}
+
+/* ---------- massagens, estética e nutrição ---------- */
+.proc-split__features--frase{--por-linha:3!important;max-width:940px!important}
+.proc-split__features--frase:has(>:nth-child(7)){--por-linha:4!important;max-width:1080px!important}
+.proc-split__features--frase:has(>:nth-child(2):last-child){--por-linha:2!important;max-width:620px!important}
+.proc-split__features--frase .proc-split__feature{min-height:150px;padding-inline:1.1rem}
+.proc-hero__linha{font-size:1.12rem;line-height:1.5;color:var(--rosa);margin:0 0 1rem}
+.proc-hero:not(.proc-hero--foto) .proc-hero__linha{margin:1rem 0 0}
+.proc-hero:not(.proc-hero--foto) .proc-hero__texto{max-width:52ch;margin:1rem auto 0}
+.proc-page-price__inner--dois{display:grid;grid-template-columns:1fr 1fr;justify-items:center;max-width:700px}
+.proc-page-price__inner--dois>:not(.proc-split__price){grid-column:1/-1}
+.proc-page-price__inner--dois .proc-split__price{flex-direction:column;align-items:center;gap:.2rem}
+.mas-lista{max-width:1040px;margin:0 auto}.mas-lista .svc-search{max-width:760px;margin-inline:auto;margin-bottom:2.2rem}
+.mas-duvida{box-sizing:border-box;max-width:940px;margin:clamp(3rem,5vw,4.4rem) auto 0;padding:clamp(2.4rem,4vw,3.4rem) 1.5rem;text-align:center;border:1.5px solid transparent;border-radius:30px;background:var(--painel);box-shadow:var(--luz)}
+.mas-duvida h3{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:600;line-height:1.15;margin:.8rem 0 1rem}
+.mas-duvida p{font-size:1.1rem;color:var(--text-light-secondary);max-width:46ch;margin:0 auto 1.8rem;text-wrap:balance}
+@media (max-width:899px){.proc-hero--foto .proc-hero__linha{order:0;margin:.8rem 0 0}}
+@media (max-width:640px){.proc-split__features--frase,.proc-split__features--frase:has(>:nth-child(7)){--por-linha:2!important}.proc-split__features--frase .proc-split__feature{padding-inline:.45rem;font-size:1rem}.proc-page-price__inner--dois{gap:1rem .6rem}}
+.proc-page-price__inner:has(table~table)>table{align-self:start}
+.nutri-pro__crn{font-size:.92rem!important;color:var(--rosa)!important}.nutri-pro__text{font-size:1.08rem!important}.proc-page-intro__sub{font-size:1.12rem}
+@media (min-width:1024px){
+  .proc-related .proc-related__grid:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));max-width:1180px;gap:1.1rem}
+  .proc-related__grid:has(>:nth-child(3):last-child) .servico-card:has(.servico-card__foto){grid-template-columns:118px minmax(0,1fr);grid-template-rows:auto auto 1fr;align-content:stretch;column-gap:1.05rem;padding-right:.9rem}
+  .proc-related__grid:has(>:nth-child(3):last-child) .servico-card__title{font-size:1.22rem;line-height:1.2}
+}
+@media (max-width:1023px) and (min-width:641px){.proc-related .proc-related__grid:has(>:nth-child(3):last-child){grid-template-columns:1fr;max-width:620px}}
+@media (min-width:1024px){.nutri-pro~.proc-page-price .proc-page-price__inner:has(table~table){grid-template-columns:1.4fr 1fr;max-width:1060px}}
