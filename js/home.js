@@ -53,6 +53,10 @@
     });
   });
 
+  // resultados em vídeo: no celular a fileira já abre no meio, com uma pessoa de cada lado
+  var desf = document.querySelector('.desf');
+  if (desf && desf.scrollWidth > desf.clientWidth) desf.scrollLeft = (desf.scrollWidth - desf.clientWidth) / 2;
+
   // ---------- rolagem: cascata e topo ----------
   if (parado || !Element.prototype.animate) return;
   var corpo = document.body, CURVA = 'cubic-bezier(.22,1,.36,1)';
@@ -98,7 +102,7 @@
       entra.unobserve(e.target);
       var t = 0;
       grupos.get(e.target).forEach(function (el) {
-        var pal = el.classList.contains('pal'), cartao = el.matches('.gr-card');
+        var pal = el.classList.contains('pal'), cartao = el.matches('.desf__v,.esp__v');
         el.classList.remove('espera');
         el.animate([{ opacity: 0, translate: pal ? '0 .7em' : cartao ? '0 12px' : '0 38px', scale: cartao ? '.93' : '1', offset: 0 }],
           { duration: pal ? 950 : 1050, delay: t, easing: CURVA, fill: 'backwards' });
@@ -106,7 +110,7 @@
       });
     });
   }, { rootMargin: '0px 0px -13% 0px', threshold: 0 });
-  document.querySelectorAll('.diferenciais__header,.sobre__content,.reviews-marquee__header,.eq__fotos,.eq__txt,.massagens__text,.section-header,.produto-cards,.produtos__cta,.google-reviews__header,.gr-reels,.google-reviews__info,.gr-cards,.nutri__head,.nutri__text,.cta-final__content,.footer__grid,' + SO).forEach(function (g) {
+  document.querySelectorAll('.diferenciais__header,.esp__topo,.esp__fotos,.esp__corpo,.reviews-marquee__header,.eq__fotos,.eq__txt,.massagens__text,.section-header,.produto-cards,.produtos__cta,.google-reviews__header,.mas,.desf,.desf__pe,.nutri__head,.nutri__text,.cta-final__content,.footer__grid,' + SO).forEach(function (g) {
     var l = g.matches(SO) ? [g] : filhos(g);
     if (!l.length || !g.offsetWidth) return;
     grupos.set(g, l);

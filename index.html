@@ -18,7 +18,7 @@
   <link rel="preload" as="image" type="image/avif" href="home/capa-computador.avif?v=3" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="home/capa-celular.avif" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css?v=20261231h">
-  <link rel="stylesheet" href="css/home.css?v=20261231i">
+  <link rel="stylesheet" href="css/home.css?v=20261231j">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/favicon.png">
   <script defer src="js/analytics.js?v=20260630c"></script>
@@ -475,19 +475,21 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
 
   <!-- ========== SOBRE / FILOSOFIA ========== -->
   <section class="sobre section-soft" id="sobre">
-    <div class="container sobre__container">
-      <div class="sobre__content reveal">
+    <div class="container esp">
+      <div class="esp__topo reveal">
         <span class="label">Nosso espaço</span>
         <h2 class="sobre__title">Criamos <span class="sobre__typewriter"></span></h2>
+      </div>
+      <div class="esp__fotos reveal">
+        <div class="esp__v esp__v--sala"><video data-toca muted loop playsinline preload="none" data-capa="home/espaco-sala.jpg"><source src="home/espaco-sala.mp4" type="video/mp4"></video></div>
+        <div class="esp__v"><video data-toca muted loop playsinline preload="none" data-capa="home/espaco-cafe.jpg"><source src="home/espaco-cafe.mp4" type="video/mp4"></video></div>
+        <div class="esp__v"><video data-toca muted loop playsinline preload="none" data-capa="home/espaco-calma.jpg"><source src="home/espaco-calma.mp4" type="video/mp4"></video></div>
+      </div>
+      <div class="esp__corpo reveal">
         <p class="sobre__text">Pensado especialmente para você recarregar suas energias.</p>
         <p class="sobre__accent-line">Trabalhamos com amor</p>
         <p class="sobre__text">Entendemos que a beleza vai além da aparência física. É uma força que pode despertar o melhor em cada um de nós.</p>
         <a href="sobre.html" class="btn-cta btn-cta-solid sobre__cta">Quero conhecer</a>
-      </div>
-      <div class="sobre__video-wrap reveal reveal-delay-1">
-        <video data-toca muted loop playsinline preload="none" data-capa="home/espaco.jpg">
-          <source src="home/espaco.mp4" type="video/mp4">
-        </video>
       </div>
     </div>
   </section>
@@ -498,24 +500,23 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
       <span class="label reviews-marquee__google-label"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span> &nbsp;·&nbsp; 5.0 &nbsp;<span class="rmq-stars">★★★★★</span></span>
       <h2>O que dizem sobre nós</h2>
     </div>
-    <div class="reviews-marquee__track-wrap" aria-hidden="true">
+    <div class="reviews-marquee__track-wrap">
       <div class="reviews-marquee__track">
-        <!-- Bloco 1 -->
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Minha experiência foi maravilhosa. A Marly é uma pessoa incrível e nos atendeu muito bem. Meu cabelo ficou maravilhoso, voltou à vida depois de anos de químicas.”</p><p class="rmq-card__author">Denise Chagas de Souza</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Ótimo atendimento, muito carismáticas e atenciosas! Meu cabelo está apaixonado por esse salão e sou muito grata por ter sido tão bem cuidada!”</p><p class="rmq-card__author">Cecilia Pereira</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Muito atenciosas e profissionais!! O respeito foi a total base do atendimento. Estou feliz! Confiem que vão ficar lindas.”</p><p class="rmq-card__author">Rafaela Brito</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Adoro esse salão, atendimento individualizado, cortesia, profissional excelente para cuidar de cabelos cacheados e crespos. Recomendo demais.”</p><p class="rmq-card__author">Vanessa Fernandes Soares Utchuk</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“A Marly tem um conhecimento incrível sobre cabelos cacheados. Saí amando o resultado e com vontade de voltar logo!”</p><p class="rmq-card__author">Camila Rodrigues</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Amei demais! Fiz hidratação e corte, saí completamente transformada. Ambiente acolhedor, equipe super atenciosa. Recomendo para todo mundo!”</p><p class="rmq-card__author">Juliana Moreira</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Fiz massagem relaxante com a Emília e foi uma das melhores experiências que já tive. Atendimento impecável do início ao fim.”</p><p class="rmq-card__author">Fernanda Alves</p></div>
-        <!-- Duplicado para loop contínuo -->
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Minha experiência foi maravilhosa. A Marly é uma pessoa incrível e nos atendeu muito bem. Meu cabelo ficou maravilhoso, voltou à vida depois de anos de químicas.”</p><p class="rmq-card__author">Denise Chagas de Souza</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Ótimo atendimento, muito carismáticas e atenciosas! Meu cabelo está apaixonado por esse salão e sou muito grata por ter sido tão bem cuidada!”</p><p class="rmq-card__author">Cecilia Pereira</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Muito atenciosas e profissionais!! O respeito foi a total base do atendimento. Estou feliz! Confiem que vão ficar lindas.”</p><p class="rmq-card__author">Rafaela Brito</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Adoro esse salão, atendimento individualizado, cortesia, profissional excelente para cuidar de cabelos cacheados e crespos. Recomendo demais.”</p><p class="rmq-card__author">Vanessa Fernandes Soares Utchuk</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“A Marly tem um conhecimento incrível sobre cabelos cacheados. Saí amando o resultado e com vontade de voltar logo!”</p><p class="rmq-card__author">Camila Rodrigues</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Amei demais! Fiz hidratação e corte, saí completamente transformada. Ambiente acolhedor, equipe super atenciosa. Recomendo para todo mundo!”</p><p class="rmq-card__author">Juliana Moreira</p></div>
-        <div class="rmq-card"><span class="rmq-stars">★★★★★</span><p class="rmq-card__text">“Fiz massagem relaxante com a Emília e foi uma das melhores experiências que já tive. Atendimento impecável do início ao fim.”</p><p class="rmq-card__author">Fernanda Alves</p></div>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Minha experiência foi maravilhosa. A Marly é uma pessoa incrível e nos atendeu muito bem. Meu cabelo ficou maravilhoso, voltou à vida depois de anos de químicas. Vale muito a pena!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">D</i>Denise Chagas de Souza</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Ótimo atendimento, muito carismáticas e atenciosas! Meu cabelo está apaixonado por esse salão e sou muito grata por ter sido tão bem cuidada! Com certeza voltarei mais vezes!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">C</i>Cecilia Pereira</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Muito atenciosas e profissionais!! O respeito foi a total base do atendimento. Estou feliz! Confiem que vão ficar lindas.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">R</i>Rafaela Brito</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Adoro esse salão, atendimento individualizado, cortesia, profissional excelente para cuidar de cabelos cacheados e crespos. Recomendo demais.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">V</i>Vanessa Fernandes Soares Utchuk</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Profissionais incríveis! A Marly tem um conhecimento incrível sobre cabelos cacheados. Saí amando o resultado e com vontade de voltar logo!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">C</i>Camila Rodrigues</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Amei demais! Fiz hidratação e corte, saí completamente transformada. Ambiente acolhedor, equipe super atenciosa. Recomendo para todo mundo!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">J</i>Juliana Moreira</figcaption></figure>
+        <figure class="rmq-card"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Lugar incrível! Fiz massagem relaxante com a Emília e foi uma das melhores experiências que já tive. Atendimento impecável do início ao fim.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">F</i>Fernanda Alves</figcaption></figure>
+        <!-- repetido para o laço contínuo -->
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Minha experiência foi maravilhosa. A Marly é uma pessoa incrível e nos atendeu muito bem. Meu cabelo ficou maravilhoso, voltou à vida depois de anos de químicas. Vale muito a pena!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">D</i>Denise Chagas de Souza</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Ótimo atendimento, muito carismáticas e atenciosas! Meu cabelo está apaixonado por esse salão e sou muito grata por ter sido tão bem cuidada! Com certeza voltarei mais vezes!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">C</i>Cecilia Pereira</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Muito atenciosas e profissionais!! O respeito foi a total base do atendimento. Estou feliz! Confiem que vão ficar lindas.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">R</i>Rafaela Brito</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Adoro esse salão, atendimento individualizado, cortesia, profissional excelente para cuidar de cabelos cacheados e crespos. Recomendo demais.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">V</i>Vanessa Fernandes Soares Utchuk</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Profissionais incríveis! A Marly tem um conhecimento incrível sobre cabelos cacheados. Saí amando o resultado e com vontade de voltar logo!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">C</i>Camila Rodrigues</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Amei demais! Fiz hidratação e corte, saí completamente transformada. Ambiente acolhedor, equipe super atenciosa. Recomendo para todo mundo!”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">J</i>Juliana Moreira</figcaption></figure>
+        <figure class="rmq-card" aria-hidden="true"><span class="rmq-stars" aria-hidden="true">★★★★★</span><blockquote class="rmq-card__text">“Lugar incrível! Fiz massagem relaxante com a Emília e foi uma das melhores experiências que já tive. Atendimento impecável do início ao fim.”</blockquote><figcaption class="rmq-card__author"><i aria-hidden="true">F</i>Fernanda Alves</figcaption></figure>
       </div>
     </div>
   </section>
@@ -960,12 +961,10 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         <a href="massagens/index.html" class="btn-cta btn-cta-solid reveal-delay-1">Conhecer as massagens</a>
       </div>
 
-      <!-- Vídeo da massagem em loop -->
-      <div class="massagem-video reveal reveal-delay-1">
-        <video class="massagem-video__el" data-toca muted loop playsinline preload="none" data-capa="home/massagem.jpg">
-          <source src="home/massagem.mp4" type="video/mp4">
-        </video>
-        <div class="massagem-video__overlay"></div>
+      <!-- Duas janelas: a Emília e as mãos -->
+      <div class="mas reveal reveal-delay-1">
+        <div class="mas__v"><video data-toca muted loop playsinline preload="none" data-capa="home/massagem-emilia.jpg"><source src="home/massagem-emilia.mp4" type="video/mp4"></video></div>
+        <div class="mas__v"><video data-toca muted loop playsinline preload="none" data-capa="home/massagem-maos.jpg"><source src="home/massagem-maos.mp4" type="video/mp4"></video></div>
       </div>
 
     </div>
@@ -1121,22 +1120,19 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         <span class="label google-reviews__label">Avaliações</span>
         <h2>Cada cliente que entra aqui <span class="brilho">sai diferente.</span></h2>
       </div>
-      <!-- Layout lado a lado: vídeo + info -->
-      <div class="google-reviews__layout">
-        <!-- Vídeos laterais, dois reels lado a lado -->
-        <div class="google-reviews__video reveal">
-          <div class="gr-reels">
-            <video data-toca muted loop playsinline preload="none" data-capa="home/reel-1.jpg" class="gr-reel">
-              <source src="home/reel-1.mp4" type="video/mp4">
-            </video>
-            <video data-toca muted loop playsinline preload="none" data-capa="home/reel-2.jpg" class="gr-reel gr-reel--offset">
-              <source src="home/reel-2.mp4" type="video/mp4">
-            </video>
-          </div>
-        </div>
-        <!-- Info: badge clicável + texto -->
-        <div class="google-reviews__info reveal reveal-delay-1">
-          <a href="https://www.google.com/maps/search/Salão+Explosion+Rua+Anujá+59+Diadema+SP" target="_blank" rel="noopener" class="google-reviews__badge">
+      <!-- Cinco resultados em vídeo, em arco -->
+    </div>
+    <div class="desf reveal" tabindex="0" role="group" aria-label="Vídeos de resultados">
+      <div class="desf__v"><video data-toca muted loop playsinline preload="none" data-capa="home/resultado-4.jpg"><source src="home/resultado-4.mp4" type="video/mp4"></video></div>
+      <div class="desf__v"><video data-toca muted loop playsinline preload="none" data-capa="home/resultado-1.jpg"><source src="home/resultado-1.mp4" type="video/mp4"></video></div>
+      <div class="desf__v"><video data-toca muted loop playsinline preload="none" data-capa="home/resultado-3.jpg"><source src="home/resultado-3.mp4" type="video/mp4"></video></div>
+      <div class="desf__v"><video data-toca muted loop playsinline preload="none" data-capa="home/resultado-2.jpg"><source src="home/resultado-2.mp4" type="video/mp4"></video></div>
+      <div class="desf__v"><video data-toca muted loop playsinline preload="none" data-capa="home/resultado-5.jpg"><source src="home/resultado-5.mp4" type="video/mp4"></video></div>
+    </div>
+    <div class="container">
+      <div class="desf__pe reveal">
+        <p class="google-reviews__human">Não só o cabelo: a confiança, o sorriso, a leveza. Isso é o que mais nos move.</p>
+        <a href="https://www.google.com/maps/search/Salão+Explosion+Rua+Anujá+59+Diadema+SP" target="_blank" rel="noopener" class="google-reviews__badge">
             <div class="google-reviews__stars">
               <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
               <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
@@ -1147,104 +1143,8 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
             <span class="google-reviews__score">5.0</span>
             <span class="google-reviews__count">no Google</span>
           </a>
-          <p class="google-reviews__cta-hint">Clique para ver todas as avaliações →</p>
-          <p class="google-reviews__human">Não só o cabelo: a confiança, o sorriso, a leveza. Isso é o que mais nos move.</p>
-        </div>
+        <p class="google-reviews__cta-hint">Clique para ver todas as avaliações →</p>
       </div>
-
-      <!-- Cards de avaliações reais -->
-      <div class="gr-cards reveal" id="grCards">
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Minha experiência foi maravilhosa. A Marly é uma pessoa incrível e nos atendeu muito bem. Meu cabelo ficou maravilhoso, voltou à vida depois de anos de químicas. Vale muito a pena!”</p>
-          <p class="gr-card__author">Denise Chagas de Souza</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Ótimo atendimento, muito carismáticas e atenciosas! Meu cabelo está apaixonado por esse salão e sou muito grata por ter sido tão bem cuidada! Com certeza voltarei mais vezes!”</p>
-          <p class="gr-card__author">Cecilia Pereira</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Muito atenciosas e profissionais!! O respeito foi a total base do atendimento. Estou feliz! Confiem que vão ficar lindas.”</p>
-          <p class="gr-card__author">Rafaela Brito</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Adoro esse salão, atendimento individualizado, cortesia, profissional excelente para cuidar de cabelos cacheados e crespos. Recomendo demais.”</p>
-          <p class="gr-card__author">Vanessa Fernandes Soares Utchuk</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Profissionais incríveis! A Marly tem um conhecimento incrível sobre cabelos cacheados. Saí amando o resultado e com vontade de voltar logo!”</p>
-          <p class="gr-card__author">Camila Rodrigues</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Amei demais! Fiz hidratação e corte, saí completamente transformada. Ambiente acolhedor, equipe super atenciosa. Recomendo para todo mundo!”</p>
-          <p class="gr-card__author">Juliana Moreira</p>
-        </div>
-
-        <div class="gr-card">
-          <div class="gr-card__stars">
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
-          </div>
-          <p class="gr-card__text">“Lugar incrível! Fiz massagem relaxante com a Emília e foi uma das melhores experiências que já tive. Atendimento impecável do início ao fim.”</p>
-          <p class="gr-card__author">Fernanda Alves</p>
-        </div>
-
-      </div>
-
-      <!-- Dots indicadores -->
-      <div class="gr-dots" id="grDots"></div>
-
-
     </div>
   </section>
 
@@ -1278,10 +1178,10 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
   <section class="cta-final" id="contato">
     <div class="container cta-final__painel">
       <div class="cta-fotos" aria-hidden="true">
-        <img src="assets/img/opt/IMG_2716.jpg?v=20261231d" alt="" loading="lazy" decoding="async" width="1020" height="1361">
-        <img src="assets/img/opt/IMG_1579.jpg?v=20261231d" alt="" loading="lazy" decoding="async" width="1020" height="1360">
-        <img src="assets/img/opt/IMG_4444.jpg?v=20261231d" alt="" loading="lazy" decoding="async" width="1020" height="1361">
-        <img src="procedimentos/fotos/liso-sorriso.jpg?v=2" alt="" loading="lazy" decoding="async" width="1050" height="1313">
+        <img src="home/fim-sol.jpg" alt="" loading="lazy" decoding="async" width="640" height="800">
+        <img src="home/fim-rosa.jpg" alt="" loading="lazy" decoding="async" width="640" height="800">
+        <img src="home/fim-jeans.jpg" alt="" loading="lazy" decoding="async" width="640" height="800">
+        <img src="home/fim-amarelo.jpg" alt="" loading="lazy" decoding="async" width="640" height="800">
       </div>
       <div class="cta-final__content reveal">
         <h2 class="cta-final__title cta-shiny-text">Seu cabelo merece esse cuidado.</h2>
@@ -1383,7 +1283,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
   </a>
 
   <script src="js/main.js?v=20261105a"></script>
-  <script src="js/carousel.js?v=20261231b"></script>
-  <script src="js/home.js?v=20261231i"></script>
+  <script src="js/carousel.js?v=20261231j"></script>
+  <script src="js/home.js?v=20261231j"></script>
 </body>
 </html>

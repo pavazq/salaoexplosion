@@ -20,9 +20,8 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .sobre__accent-line{font-size:clamp(1.5rem,2.5vw,1.95rem)}
 [data-page="home"] .rmq-card{width:clamp(290px,36vw,390px)}
 [data-page="home"] .rmq-card__text{font-size:clamp(1.02rem,1.35vw,1.12rem);line-height:1.65}
-[data-page="home"] .rmq-card__author,[data-page="home"] .gr-card__author{font-size:.94rem;letter-spacing:.02em;color:#cdaeea}
-[data-page="home"] .gr-card__text{font-size:1.03rem}
-[data-page="home"] .gr-card__stars svg{width:18px;height:18px}
+[data-page="home"] .rmq-card__author{font-size:.94rem;letter-spacing:.02em;color:#cdaeea}
+
 [data-page="home"] .produto-card__body h3{font-size:1.3rem}
 [data-page="home"] .produto-card__body p{font-size:1rem;line-height:1.5}
 [data-page="home"] .produto-card__body .label{font-size:.84rem;color:var(--pink)}
@@ -62,14 +61,12 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 .whatsapp-float{transition:opacity .5s ease,visibility .5s,transform .3s ease,box-shadow .3s ease}
 
 /* ---------- espaço, equipe, produtos ---------- */
-[data-page="home"] .sobre__container{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+
 [data-page="home"] .sobre__title{min-height:2.35em;display:block}
-[data-page="home"] .massagem-video{width:min(460px,100%)}
+
 [data-page="home"] .produto-card__img-wrap{width:clamp(130px,15.5vw,190px);min-width:clamp(130px,15.5vw,190px)}
 [data-page="home"] .produto-card__img{object-fit:cover;padding:0}
-[data-page="home"] .gr-reel{width:min(230px,22vw)}
-[data-page="home"] .google-reviews__layout{max-width:1000px}
-[data-page="home"] .google-reviews__info{max-width:460px}
+
 [data-page="home"] .google-reviews__header h2{max-width:16em;margin-inline:auto}
 
 /* ---------- rodapé com a assinatura ---------- */
@@ -87,10 +84,9 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 }
 @media (max-width:359px){.hx__b{flex-direction:column;align-items:stretch}.hx__b .btn-cta{flex:none;min-height:50px;font-size:16px}.hx__ass{width:66vw}}
 @media (max-width:768px){
-  [data-page="home"] .sobre__container{grid-template-columns:minmax(0,1fr)}
+
   [data-page="home"] .sobre__title{min-height:3.45em}
-  [data-page="home"] .massagem-video{width:min(340px,100%)}
-  [data-page="home"] .gr-reel{width:min(170px,42vw)}
+
   [data-page="home"] .cta-final__text{font-size:1.12rem}
 }
 @media (max-width:640px){
@@ -118,8 +114,8 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
   [data-page="home"] .reveal.casc{opacity:1;transform:none;transition:none}
   .espera{opacity:0}
   .pal{display:inline-block}
-  [data-page="home"] .sobre__video-wrap.reveal,[data-page="home"] .massagem-video.reveal,[data-page="home"] .nutri__photo.reveal{transform:translateY(56px) scale(.93);transition:opacity .9s ease,transform 1.3s cubic-bezier(.22,1,.36,1)}
-  [data-page="home"] .sobre__video-wrap.visible,[data-page="home"] .massagem-video.visible,[data-page="home"] .nutri__photo.visible{transform:none}
+[data-page="home"] .nutri__photo.reveal{transform:translateY(56px) scale(.93);transition:opacity .9s ease,transform 1.3s cubic-bezier(.22,1,.36,1)}
+[data-page="home"] .nutri__photo.visible{transform:none}
 
   /* ligado à rolagem pelo próprio navegador (Chrome, Edge, Safari 26 em diante); nos outros a foto fica parada */
   @supports (animation-timeline:view()){
@@ -127,17 +123,15 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
     .hx__v{animation:hx-fundo linear both;animation-timeline:scroll(root);animation-range:0px 100svh}
     .hx__t{animation:hx-sai linear both;animation-timeline:scroll(root);animation-range:12svh 78svh}
     .hx__pausa{animation:some linear both;animation-timeline:scroll(root);animation-range:0px 30svh}
-    .sobre__video-wrap,.massagem-video,.nutri__photo,.gr-reels,.img-trail-wrap{view-timeline:--foto block}
-    [data-page="home"] .sobre__video-wrap video,[data-page="home"] .massagem-video__el,[data-page="home"] .nutri__photo img{animation:dentro linear both;animation-timeline:--foto}
-    .gr-reel{--d:20;animation:corre linear both;animation-timeline:--foto}
-    .gr-reel--offset{--d:58}
+.nutri__photo,.img-trail-wrap{view-timeline:--foto block}
+[data-page="home"] .nutri__photo img{animation:dentro linear both;animation-timeline:--foto}
+
     .foto-r{animation:corre linear both;animation-timeline:--foto}
   }
 }
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference) and (min-width:901px){
-    [data-page="home"] .sobre__video-wrap,[data-page="home"] .massagem-video,[data-page="home"] .nutri__photo{--d:42;animation:corre linear both;animation-timeline:view()}
-    .gr-reel{--d:28}.gr-reel--offset{--d:84}
+[data-page="home"] .nutri__photo{--d:42;animation:corre linear both;animation-timeline:view()}
   }
 }
 @keyframes hx-fundo{to{translate:0 14%;scale:1.07}}
@@ -146,12 +140,11 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 @keyframes dentro{from{translate:0 -5%;scale:1.13}to{translate:0 5%;scale:1.13}}
 @keyframes corre{from{translate:0 calc(var(--d)*1px)}to{translate:0 calc(var(--d)*-1px)}}
 
-
 /* ---------- segunda rodada de detalhes ---------- */
 /* rótulos: uma cor só, clara o bastante para ler sobre o roxo; o rosa fica nas seções que já eram rosa */
 [data-page="home"] .label,[data-page="home"] .google-reviews__label{color:#cdaeea}
 [data-page="home"] .massagens__label,[data-page="home"] .nutri__label,[data-page="home"] .produto-card__body .label{color:#e6a5c2}
-[data-page="home"] .sobre__content .label,[data-page="home"] .mobile-results-header .label{display:block;margin-bottom:.8rem}
+[data-page="home"] .mobile-results-header .label{display:block;margin-bottom:.8rem}
 [data-page="home"] .reviews-marquee__google-label{font-size:1.06rem;letter-spacing:.01em;text-transform:none;font-weight:600;color:#fff}
 [data-page="home"] .rmq-stars{letter-spacing:.08em}
 
@@ -162,7 +155,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .header.scrolled::before{opacity:0}
 
 /* textos centralizados sem palavra sozinha na última linha */
-[data-page="home"] :is(.sobre__text,.massagens__cta-desc,.produtos__cta-desc,.nutri__desc,.dif-card__desc,.cta-final__text,.produto-card__body p,.rmq-card__text,.gr-card__text){text-wrap:balance}
+[data-page="home"] :is(.sobre__text,.massagens__cta-desc,.produtos__cta-desc,.nutri__desc,.dif-card__desc,.cta-final__text,.produto-card__body p,.rmq-card__text){text-wrap:balance}
 
 /* botões: a mesma medida em toda a página e um brilho que passa ao apontar */
 [data-page="home"] section:not(.hx) .btn-cta-solid{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 2.2rem;font-size:1.06rem;margin-inline:auto}
@@ -171,8 +164,8 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
   [data-page="home"] .btn-cta::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.34) 50%,transparent 62%);transform:translateX(-101%);pointer-events:none}
   [data-page="home"] .btn-cta:hover::after{transform:translateX(101%);transition:transform .9s cubic-bezier(.22,1,.36,1)}
-  [data-page="home"] :is(.rmq-card,.gr-card){transition:filter .35s ease}
-  [data-page="home"] :is(.rmq-card,.gr-card):hover{filter:brightness(1.14)}
+  [data-page="home"] .rmq-card{transition:filter .35s ease}
+  [data-page="home"] .rmq-card:hover{filter:brightness(1.14)}
   [data-page="home"] .dif-card .dif-card__cta svg{transition:transform .35s cubic-bezier(.22,1,.36,1)}
   [data-page="home"] .dif-card:hover .dif-card__cta svg{transform:translateX(6px)}
   [data-page="home"] .reviews-marquee__track-wrap:hover .reviews-marquee__track{animation-play-state:paused}
@@ -181,12 +174,8 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] ::selection{background:#b14eff;color:#fff}
 
 /* espaço: o vídeo cresce e mostra o salão */
-[data-page="home"] .sobre__video-wrap{aspect-ratio:4/3;border-radius:24px}
-
 
 /* avaliações: autora sempre no pé do cartão */
-[data-page="home"] .gr-card{display:flex;flex-direction:column}
-[data-page="home"] .gr-card__author{margin-top:auto;padding-top:.9rem}
 
 /* fechamento */
 [data-page="home"] .cta-final__title{font-size:clamp(2.5rem,5.4vw,4.2rem);line-height:1.12}
@@ -196,7 +185,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 }
 @media (max-width:768px){
   [data-page="home"] .header__logo img{height:56px}
-  [data-page="home"] .sobre__video-wrap{border-radius:20px}
+
   [data-page="home"] .cta-final__title{font-size:min(9.5vw,2.6rem)}
   /* setas dos resultados: saíam cortadas pelas bordas da tela */
   [data-page="home"] .res-stack-scene{position:relative;gap:0}
@@ -233,21 +222,18 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 [data-page="home"] .dif-card__cta{justify-self:start;align-self:end;margin-top:.95rem;padding:0;border:0;background:none;box-shadow:none;color:#f0a9c8;white-space:nowrap}
 
 /* espaço */
-[data-page="home"] .sobre__video-wrap{border-radius:28px;box-shadow:0 0 0 1.5px rgba(255,255,255,.16),-14px -10px 70px rgba(126,78,164,.38),18px 18px 80px rgba(168,84,122,.28),0 26px 64px rgba(0,0,0,.5)}
 
 /* depoimentos */
 [data-page="home"] .rmq-card{padding:1.7rem 1.6rem 1.5rem;border-radius:24px;border:1.5px solid transparent;-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--cartao);box-shadow:0 16px 40px rgba(7,0,14,.4)}
 [data-page="home"] .rmq-card .rmq-stars{display:block;font-size:1.25rem;letter-spacing:.14em;margin-bottom:.8rem}
-[data-page="home"] .gr-card{border:1.5px solid transparent;border-radius:24px;-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--cartao);box-shadow:0 16px 40px rgba(7,0,14,.4)}
-[data-page="home"] .gr-reel{width:min(290px,25vw);border-radius:26px}
-[data-page="home"] .google-reviews__layout{max-width:1140px}
+
 [data-page="home"] .google-reviews__score{font-size:2.5rem}
 
 /* massagens e nutrição: painel aceso com a imagem encostada na borda */
 [data-page="home"] :is(.massagens__layout,.nutri__layout){box-sizing:border-box;width:calc(100% - 3rem);max-width:1180px;padding:0;gap:0;border:1.5px solid transparent;border-radius:34px;overflow:hidden;background:var(--painel);box-shadow:var(--luz)}
 [data-page="home"] .massagens__layout{display:grid;grid-template-columns:minmax(0,1fr) 43%;align-items:center}
 [data-page="home"] .nutri__layout{grid-template-columns:43% minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:"photo ." "photo head" "photo text" "photo ."}
-[data-page="home"] :is(.massagem-video,.nutri__photo){width:100%;height:100%;min-height:clamp(480px,46vw,620px);aspect-ratio:auto;border-radius:0;box-shadow:none;align-self:stretch}
+[data-page="home"] .nutri__photo{width:100%;height:100%;min-height:clamp(480px,46vw,620px);aspect-ratio:auto;border-radius:0;box-shadow:none;align-self:stretch}
 [data-page="home"] .massagens__text{justify-self:center;padding:3rem 2.2rem}
 [data-page="home"] .nutri__head{padding:0 2.2rem}
 [data-page="home"] .nutri__text{padding:0 2.2rem}
@@ -272,15 +258,15 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 @media (min-width:901px){
   [data-page="home"] .cta-final{padding-block:5.5rem 6rem}
   /* dentro do painel a moldura fica parada; só a imagem corre por dentro */
-  [data-page="home"] :is(.massagem-video,.nutri__photo){animation:none!important;transform:none!important}
+  [data-page="home"] .nutri__photo{animation:none!important;transform:none!important}
 }
 @media (max-width:1023px) and (min-width:901px){.cta-fotos img{width:140px}[data-page="home"] .cta-final__content{max-width:440px}}
 @media (max-width:900px){
   [data-page="home"] :is(.massagens__layout,.nutri__layout,.cta-final__painel){width:calc(100% - 2rem);border-radius:28px}
   [data-page="home"] .massagens__layout{grid-template-columns:minmax(0,1fr)}
   [data-page="home"] .nutri__layout{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"photo" "head" "text"}
-  [data-page="home"] .massagem-video{order:-1}
-  [data-page="home"] :is(.massagem-video,.nutri__photo){min-height:0;aspect-ratio:1/1.05;transform:none!important}
+
+  [data-page="home"] .nutri__photo{min-height:0;aspect-ratio:1/1.05;transform:none!important}
   [data-page="home"] .massagens__text{padding:1.9rem 1.3rem 2.3rem}
   [data-page="home"] .nutri__head{padding:1.9rem 1.3rem 0}
   [data-page="home"] .nutri__text{padding:1rem 1.3rem 2.2rem}
@@ -291,7 +277,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
   [data-page="home"] .cta-final__painel{padding:2.6rem 1.2rem 2.6rem}
 }
 @media (max-width:768px){
-  [data-page="home"] .gr-reel{width:min(180px,43vw);border-radius:22px}
+
   [data-page="home"] .google-reviews__badge{flex-wrap:nowrap;white-space:nowrap;padding-inline:1.2rem;gap:.6rem}
   [data-page="home"] .google-reviews__score{font-size:1.9rem}
 }
@@ -304,9 +290,9 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 /* tablet: os painéis continuam lado a lado */
 @media (max-width:900px) and (min-width:641px){
   [data-page="home"] .massagens__layout{grid-template-columns:minmax(0,1fr) 43%}
-  [data-page="home"] .massagem-video{order:0}
+
   [data-page="home"] .nutri__layout{grid-template-columns:43% minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:"photo ." "photo head" "photo text" "photo ."}
-  [data-page="home"] :is(.massagem-video,.nutri__photo){aspect-ratio:auto;min-height:480px}
+  [data-page="home"] .nutri__photo{aspect-ratio:auto;min-height:480px}
   [data-page="home"] .nutri__head{padding-top:2rem}[data-page="home"] .nutri__text{padding-bottom:2rem}
 }
 @media (max-width:900px){
@@ -315,7 +301,7 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 }
 /* nos painéis a imagem quase não amplia, para ficar na nitidez cheia */
 @keyframes dentro-leve{from{translate:0 -2.4%;scale:1.055}to{translate:0 2.4%;scale:1.055}}
-@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){[data-page="home"] :is(.massagem-video__el,.nutri__photo img){animation-name:dentro-leve}}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){[data-page="home"] .nutri__photo img{animation-name:dentro-leve}}}
 
 /* tom fechado nos textos de destaque */
 [data-page="home"] :is(.sobre__typewriter,.sobre__accent-line){color:#c6a3ea}
@@ -374,3 +360,80 @@ body[data-page="home"]{--text-light-secondary:rgba(237,230,247,.86)}
 @media (prefers-reduced-motion:reduce){.eq__p,.eq__p img,.eq__p::before,.eq__p::after,.eq__leg,.eq__bio,.eq__bio.on{transition:none}}
 @media (min-width:641px) and (max-width:1199px){.eq__p.on{flex-grow:2.5}.eq__fotos{gap:10px}}
 @media (max-width:370px){.eq__fotos{gap:8px}.eq__leg small{font-size:.8rem}}
+
+/* ---------- quarta rodada: espaço, depoimentos, massagens, resultados ---------- */
+:is(.esp__v,.mas__v,.desf__v){position:relative;overflow:hidden;background:#2c1243}
+:is(.esp__v,.mas__v,.desf__v) video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+:is(.esp__v,.desf__v)::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(219,196,238,.3);pointer-events:none}
+
+/* espaço: o salão em três cenas, o texto ao lado */
+.esp{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);grid-template-areas:"fotos topo" "fotos corpo";grid-template-rows:auto auto;align-content:center;column-gap:clamp(2.2rem,4.5vw,4rem)}
+.esp__fotos{grid-area:fotos;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.esp__v{aspect-ratio:16/10;border-radius:22px;box-shadow:0 22px 54px rgba(7,0,14,.45)}
+.esp__v--sala{grid-column:1/-1;border-radius:28px}
+.esp__topo{grid-area:topo;align-self:end}
+.esp__corpo{grid-area:corpo;align-self:start}
+.esp__topo .label{display:block;margin-bottom:1rem}
+[data-page="home"] .esp .sobre__title{font-size:clamp(2.3rem,3.7vw,3.1rem);line-height:1.12;letter-spacing:-.015em;min-height:3.4em;margin:0 0 .9rem}
+.esp .sobre__typewriter{display:inline}
+[data-page="home"] .esp .sobre__accent-line{font-size:1.4rem;margin:1.1rem 0 .5rem}
+[data-page="home"] .esp .sobre__cta{margin-top:1.5rem}
+
+/* depoimentos: aspas grandes, nome com a inicial */
+[data-page="home"] .rmq-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;width:clamp(300px,31vw,430px);margin:0;padding:1.8rem 1.7rem 1.5rem;text-align:left}
+[data-page="home"] .rmq-card::before{content:"\201C";position:absolute;right:1.2rem;top:.9rem;font-size:7.5rem;line-height:1;font-weight:600;color:#cdaeea;opacity:.2;pointer-events:none}
+[data-page="home"] .rmq-card__text{margin:0;font-size:clamp(1.08rem,1.4vw,1.2rem);line-height:1.55;text-align:left;text-wrap:pretty;color:#f1e9fb}
+[data-page="home"] .rmq-card__author{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:1.4rem;font-size:1.02rem;font-weight:600;letter-spacing:0;color:#f1e9fb;text-align:left}
+.rmq-card__author i{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;font-style:normal;font-size:1.1rem;background:linear-gradient(150deg,#7a4a9c,#43205c);box-shadow:inset 0 0 0 1px rgba(226,205,243,.34)}
+
+/* massagens: duas janelas em pé dentro do painel */
+.mas{align-self:stretch;display:grid;grid-template-columns:1fr 1fr;gap:3px;min-height:clamp(500px,46vw,620px)}
+[data-page="home"] .massagens__layout{grid-template-columns:minmax(0,1fr) 54%}
+@media (min-width:901px){
+  [data-page="home"] :is(.massagens__text,.nutri__head,.nutri__text){text-align:left;justify-self:start;padding-inline:clamp(2.4rem,4.6vw,4.2rem)}
+  [data-page="home"] :is(.massagens__text,.nutri__text) :is(p,.btn-cta){margin-inline:0}
+  [data-page="home"] .nutri__text{align-items:flex-start;margin:0;max-width:none}
+}
+
+/* resultados em vídeo: cinco em arco, de borda a borda */
+.desf{display:flex;justify-content:center;gap:clamp(12px,1.3vw,20px);padding:0 clamp(1rem,3vw,3rem);margin:2.6rem auto 0;max-width:1560px;outline-offset:6px}
+.desf__v{flex:1 1 0;aspect-ratio:.64;border-radius:26px;box-shadow:0 24px 58px rgba(7,0,14,.5)}
+.desf__v:is(:nth-child(2),:nth-child(4)){top:26px}
+.desf__v:is(:nth-child(1),:nth-child(5)){top:74px}
+.desf__pe{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:3rem;text-align:center}
+[data-page="home"] .desf__pe .google-reviews__human{max-width:34rem;margin:0;font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.5}
+[data-page="home"] .desf__pe .google-reviews__cta-hint{margin:0}
+
+/* produtos: foto em pé, até a borda do cartão */
+[data-page="home"] .produto-card{overflow:hidden}
+[data-page="home"] .produto-card__img-wrap{margin:0;aspect-ratio:1/1.12;border-radius:0}
+[data-page="home"] .produto-card__img-wrap{-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+@media (min-width:641px){[data-page="home"] .produto-card__body{text-align:left;padding:.4rem 1.35rem 1.7rem}[data-page="home"] .produto-card__body p{text-wrap:pretty}}
+
+@media (max-width:1023px){
+  .esp{grid-template-columns:minmax(0,1fr);grid-template-areas:"topo" "fotos" "corpo";text-align:center}
+  [data-page="home"] .esp .sobre__title{min-height:2.3em;margin-bottom:1.4rem;font-size:clamp(2.2rem,6vw,3.1rem)}
+  .esp__corpo{margin-top:1.8rem}
+  .esp__corpo .sobre__text{max-width:34rem;margin-inline:auto}
+  [data-page="home"] .esp .sobre__cta{margin-inline:auto}
+}
+@media (min-width:1024px){.esp .sobre__text{text-align:left}[data-page="home"] .esp .sobre__cta{margin-inline:0!important;align-self:flex-start}}
+@media (max-width:900px){
+  .mas{order:-1;width:100%;min-height:0}
+  /* a proporção fica em cada janela: no Safari, dada ao conjunto, a altura virava zero */
+  .mas__v{aspect-ratio:.545}
+  .desf{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 19vw 0;margin-top:1.8rem;gap:14px;-webkit-overflow-scrolling:touch}
+  .desf::-webkit-scrollbar{display:none}
+  .desf__v{flex:0 0 min(62vw,330px);scroll-snap-align:center}
+  .desf .desf__v.desf__v{top:0}
+  .desf__pe{margin-top:1.9rem}
+}
+@media (max-width:900px) and (min-width:641px){.mas{order:0;min-height:480px}.mas__v{aspect-ratio:auto}.desf{padding-inline:calc(50vw - 165px)}}
+@media (max-width:640px){
+  [data-page="home"] .massagens__layout{grid-template-columns:minmax(0,1fr)}
+  [data-page="home"] .esp .sobre__title{min-height:3.4em}
+  .esp__fotos{gap:9px}.esp__v{border-radius:18px}.esp__v--sala{border-radius:22px;aspect-ratio:4/3}
+  [data-page="home"] .rmq-card{width:min(82vw,330px)}
+}
+[data-page="home"] .diferenciais{padding-bottom:clamp(2rem,3vw,3rem)}
+[data-page="home"] .diferenciais__header{margin-bottom:2.4rem}
