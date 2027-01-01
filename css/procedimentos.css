@@ -300,3 +300,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 }
 @media (max-width:1023px) and (min-width:641px){.proc-related .proc-related__grid:has(>:nth-child(3):last-child){grid-template-columns:1fr;max-width:620px}}
 @media (min-width:1024px){.nutri-pro~.proc-page-price .proc-page-price__inner:has(table~table){grid-template-columns:1.4fr 1fr;max-width:1060px}}
+
+/* foto em avif com reserva em jpg: a moldura continua sendo a propria imagem */
+.foto-av{display:contents}.foto-av source{display:none}
+.foto-av img{object-position:50% 62%}

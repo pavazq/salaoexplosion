@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://salaoexplosion.com.br/assets/img/link/salao.jpg">
   <title>Salão Explosion, Venha sentir Explosion em seu coração</title>
-  <link rel="preload" as="image" type="image/avif" href="../home/capa-computador.avif?v=6" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="../home/capa-computador.avif?v=7" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="../home/capa-celular.avif?v=3" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
   <link rel="stylesheet" href="../css/style.css?v=20261231h">
   <link rel="stylesheet" href="../css/procedimentos.css?v=20261231g">
@@ -270,11 +270,11 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
       <div class="lp-hero__fundo"><picture>
         <source srcset="../home/capa-celular.avif?v=3" type="image/avif" media="(max-width:900px) and (orientation:portrait)">
         <source srcset="../home/capa-celular.jpg?v=3" media="(max-width:900px) and (orientation:portrait)">
-        <source srcset="../home/capa-computador.avif?v=6" type="image/avif">
-        <img class="lp-hero__capa" src="../home/capa-computador.jpg?v=4" alt="" fetchpriority="high">
+        <source srcset="../home/capa-computador.avif?v=7" type="image/avif">
+        <img class="lp-hero__capa" src="../home/capa-computador.jpg?v=5" alt="" fetchpriority="high">
       </picture><video class="lp-hero__v" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
-        <source src="../home/hero-computador-leve.mp4?v=4" type='video/mp4; codecs="hvc1.1.6.L150.B0"' media="(orientation:landscape), (min-width:901px)">
-        <source src="../home/hero-computador.mp4?v=5" type="video/mp4" media="(orientation:landscape), (min-width:901px)">
+        <source src="../home/hero-computador-leve.mp4?v=5" type='video/mp4; codecs="hvc1.1.6.L150.B0"' media="(orientation:landscape), (min-width:901px)">
+        <source src="../home/hero-computador.mp4?v=6" type="video/mp4" media="(orientation:landscape), (min-width:901px)">
       </video></div>
       <script>
       /* no celular, a foto de abertura baixa sozinha e o vídeo só começa depois dela */
@@ -283,7 +283,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         if (!matchMedia('(max-width:900px) and (orientation:portrait)').matches) return setTimeout(function () { v.currentSrc || v.load(); });
         function vai() {
           c.onload = c.onerror = null;
-          v.src = v.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"') ? '../home/hero-celular-leve.mp4?v=5' : '../home/hero-celular.mp4?v=6';
+          v.src = v.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"') ? '../home/hero-celular-leve.mp4?v=6' : '../home/hero-celular.mp4?v=7';
           /* foto demorou = internet fraca: o vídeo só entra quando der para rodar sem parar */
           var r = performance.getEntriesByName(c.currentSrc)[0];
           if (v.autoplay && !(r && r.duration > 720)) v.play().catch(function () {});
