@@ -300,8 +300,6 @@ button.pg-card{font:inherit;color:inherit;cursor:pointer;background:var(--cartao
   .pg-card .lp-ir{grid-column:1/-1;padding-top:.8rem}
   .lp-video-card__play span{width:74px;height:74px}.lp-video-card__play svg{width:34px;height:34px}
   .lp-video-card{aspect-ratio:16/9}
-  .lp-hero__t{bottom:max(6svh,104px)}
-  .lp-hero__t .btn-cta{width:min(100%,340px)}
 }
 @media (prefers-reduced-motion:reduce){.lp-fita__t,.lp-popup,.lp-popup *{animation:none!important}.lp-popup__sparkles{display:none}}
 video.proc-hero__foto{object-position:50% 20%}
@@ -310,6 +308,19 @@ video.proc-hero__foto{object-position:50% 20%}
   .pg .cta-final .btn-cta-lg{padding-inline:1.25rem}
 }
 @media (max-width:359px){.pg .btn-cta-lg{padding-inline:1rem;font-size:1rem}.pg .brilho{padding-inline:0;margin-inline:0}}
+/* landing no celular: o texto fica todo abaixo do rosto da cliente. tela baixa, titulo em uma linha; tela alta, em duas */
+@media (max-width:900px) and (orientation:portrait){
+  .lp-hero{min-height:540px}
+  .lp-hero__fundo::after{background:linear-gradient(#0d0420b3,#0d042000 22%),linear-gradient(#0d042000 42%,#0d0420c7 68%,#0d0420f7 94%,#0d0420 100%)}
+  .lp-hero__t{inset:auto 1rem max(24px,4svh)}
+  .lp-hero__t .label{font-size:clamp(13px,4.15vw,1.1rem);letter-spacing:.06em;line-height:1.5;white-space:nowrap}
+  .lp-hero__t h1{font-size:min(9.6vw,3.8rem);white-space:nowrap;margin:.3rem 0 .55rem}
+  .lp-hero__t p{font-size:clamp(15px,4.6vw,1.45rem);line-height:1.4;max-width:none;margin-bottom:1rem}
+  .lp-hero__t .btn-cta{min-height:54px;padding:.8rem 1.6rem}
+}
+@media (max-width:900px) and (orientation:portrait) and (min-aspect-ratio:2/3){.lp-hero__capa,.lp-hero__v{object-position:50% 17%}}
+@media (max-width:359px){.lp-hero__t .btn-cta{padding-inline:1.05rem}}
+@media (max-width:640px) and (max-aspect-ratio:54/100){.lp-hero__t h1{font-size:13.4vw;line-height:.98;white-space:normal}}
 .lp-popup__wa-btn svg{flex:none}
 .pg:has(.pg-404){background:none}
 /* o overflow do style.css impede a foto lateral de acompanhar a rolagem */
