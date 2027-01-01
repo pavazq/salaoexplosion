@@ -286,7 +286,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
           v.src = v.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"') ? '../home/hero-celular-leve.mp4?v=2' : '../home/hero-celular.mp4?v=3';
           /* foto demorou = internet fraca: o vídeo só entra quando der para rodar sem parar */
           var r = performance.getEntriesByName(c.currentSrc)[0];
-          if (v.autoplay && !(r && r.duration > 1500)) v.play().catch(function () {});
+          if (v.autoplay && !(r && r.duration > 950)) v.play().catch(function () {});
         }
         c.complete ? vai() : c.onload = c.onerror = vai;
       })(document.querySelector('.lp-hero__capa'), document.querySelector('.lp-hero__v'));
