@@ -317,7 +317,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
       </div>
     </section>
     <section class="pg-sec">
-      <div class="container"><div class="pg-video lp-video-card" id="vc1"><video autoplay muted loop playsinline preload="metadata" id="lv1"><source src="../Imagens/espaco-salao.f299.mp4" type="video/mp4"></video><div class="lp-video-card__play" id="vp1" role="button" tabindex="0" aria-label="Tocar o vídeo com som"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg></span></div></div></div>
+      <div class="container"><div class="pg-video lp-video-card" id="vc1"><video data-toca data-celular="../home/sobre-celular.mp4" muted loop playsinline preload="none" poster="../home/sobre.webp" id="lv1"><source src="../home/sobre.mp4" type="video/mp4"></video><div class="lp-video-card__play" id="vp1" role="button" tabindex="0" aria-label="Tocar o vídeo com som"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg></span></div></div></div>
     </section>
     <section class="pg-sec">
       <div class="container">
@@ -383,7 +383,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
   </a>
 
   <script src="../js/main.js?v=20261105a"></script>
-  <script src="../js/paginas.js?v=20261231h"></script>
+  <script src="../js/paginas.js?v=20261231m"></script>
   <script>
   (function() {
     var openBtn = document.getElementById('lpOpenForm');
@@ -491,8 +491,8 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
       var ovl  = document.getElementById(ids[2]);
       if (!vid) return;
 
-      // autoplay mudo já declarado no atributo; garante loop
-      vid.play().catch(function() {});
+      // autoplay mudo já declarado no atributo; garante loop (o data-toca começa quando aparece na tela)
+      if (!vid.hasAttribute('data-toca')) vid.play().catch(function() {});
 
       // clicar no overlay ou no vídeo: remove overlay, ativa som
       function interact() {
