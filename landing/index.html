@@ -14,8 +14,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://salaoexplosion.com.br/assets/img/link/salao.jpg">
   <title>Salão Explosion, Venha sentir Explosion em seu coração</title>
-  <link rel="preload" as="image" type="image/avif" href="../home/capa-computador.avif?v=4" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
-  <link rel="preload" as="image" type="image/avif" href="../home/capa-celular.avif?v=2" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="../home/capa-computador.avif?v=5" media="(orientation:landscape), (min-width:901px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="../home/capa-celular.avif?v=3" media="(max-width:900px) and (orientation:portrait)" fetchpriority="high">
   <link rel="stylesheet" href="../css/style.css?v=20261231h">
   <link rel="stylesheet" href="../css/procedimentos.css?v=20261231g">
   <link rel="stylesheet" href="../css/paginas.css?v=20261231k">
@@ -268,13 +268,13 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
   <main class="pg">
     <section class="lp-hero">
       <div class="lp-hero__fundo"><picture>
-        <source srcset="../home/capa-celular.avif?v=2" type="image/avif" media="(max-width:900px) and (orientation:portrait)">
+        <source srcset="../home/capa-celular.avif?v=3" type="image/avif" media="(max-width:900px) and (orientation:portrait)">
         <source srcset="../home/capa-celular.jpg?v=3" media="(max-width:900px) and (orientation:portrait)">
-        <source srcset="../home/capa-computador.avif?v=4" type="image/avif">
-        <img class="lp-hero__capa" src="../home/capa-computador.jpg?v=2" alt="" fetchpriority="high">
+        <source srcset="../home/capa-computador.avif?v=5" type="image/avif">
+        <img class="lp-hero__capa" src="../home/capa-computador.jpg?v=3" alt="" fetchpriority="high">
       </picture><video class="lp-hero__v" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
-        <source src="../home/hero-computador-leve.mp4?v=2" type='video/mp4; codecs="hvc1.1.6.L150.B0"' media="(orientation:landscape), (min-width:901px)">
-        <source src="../home/hero-computador.mp4?v=3" type="video/mp4" media="(orientation:landscape), (min-width:901px)">
+        <source src="../home/hero-computador-leve.mp4?v=3" type='video/mp4; codecs="hvc1.1.6.L150.B0"' media="(orientation:landscape), (min-width:901px)">
+        <source src="../home/hero-computador.mp4?v=4" type="video/mp4" media="(orientation:landscape), (min-width:901px)">
       </video></div>
       <script>
       /* no celular, a foto de abertura baixa sozinha e o vídeo só começa depois dela */
@@ -283,10 +283,10 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
         if (!matchMedia('(max-width:900px) and (orientation:portrait)').matches) return setTimeout(function () { v.currentSrc || v.load(); });
         function vai() {
           c.onload = c.onerror = null;
-          v.src = v.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"') ? '../home/hero-celular-leve.mp4?v=3' : '../home/hero-celular.mp4?v=4';
+          v.src = v.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"') ? '../home/hero-celular-leve.mp4?v=4' : '../home/hero-celular.mp4?v=5';
           /* foto demorou = internet fraca: o vídeo só entra quando der para rodar sem parar */
           var r = performance.getEntriesByName(c.currentSrc)[0];
-          if (v.autoplay && !(r && r.duration > 950)) v.play().catch(function () {});
+          if (v.autoplay && !(r && r.duration > 720)) v.play().catch(function () {});
         }
         c.complete ? vai() : c.onload = c.onerror = vai;
       })(document.querySelector('.lp-hero__capa'), document.querySelector('.lp-hero__v'));
@@ -317,7 +317,7 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
       </div>
     </section>
     <section class="pg-sec">
-      <div class="container"><div class="pg-video lp-video-card" id="vc1"><video data-toca data-celular="../home/sobre-celular.mp4" muted loop playsinline preload="none" poster="../home/sobre.webp" id="lv1"><source src="../home/sobre.mp4" type="video/mp4"></video><div class="lp-video-card__play" id="vp1" role="button" tabindex="0" aria-label="Tocar o vídeo com som"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg></span></div></div></div>
+      <div class="container"><div class="pg-video lp-video-card" id="vc1"><video data-toca data-celular="../home/sobre-celular.mp4" muted loop playsinline preload="none" data-capa="../home/sobre.webp" id="lv1"><source src="../home/sobre.mp4" type="video/mp4"></video><div class="lp-video-card__play" id="vp1" role="button" tabindex="0" aria-label="Tocar o vídeo com som"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg></span></div></div></div>
     </section>
     <section class="pg-sec">
       <div class="container">
@@ -382,8 +382,15 @@ c12 -20 -4 -54 -106 -224 -109 -183 -209 -337 -258 -395 -25 -30 -65 -84 -89
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
-  <script src="../js/main.js?v=20261105a"></script>
-  <script src="../js/paginas.js?v=20261231m"></script>
+  <script fetchpriority="low" src="../js/main.js?v=20261105a"></script>
+  <script fetchpriority="low" src="../js/paginas.js?v=20261231m"></script>
+  <script>
+  /* a capa do filme só baixa depois da foto de abertura */
+  (function (c, f) {
+    function poe() { f.poster = f.dataset.capa; }
+    c.complete ? poe() : ['load', 'error'].forEach(function (e) { c.addEventListener(e, poe); });
+  })(document.querySelector('.lp-hero__capa'), document.getElementById('lv1'));
+  </script>
   <script>
   (function() {
     var openBtn = document.getElementById('lpOpenForm');
